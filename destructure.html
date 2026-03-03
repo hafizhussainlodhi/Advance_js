@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 🚩🚩🚩🚩🚩
+        // DeStructure
+
+        // const products = [
+        //     {
+        //         id: 101,
+        //         info: {
+        //             name: "Gaming Laptop",
+        //             brand: "ROG",
+        //             specs: { cpu: "i9", ram: "32GB" }
+        //         },
+        //         variants: [
+        //             { color: "Black", price: 1200, available: true },
+        //             { color: "Silver", price: 1250, available: false }
+        //         ],
+        //         tags: ["tech", "high-end"]
+        //     },
+        //     {
+        //         id: 102,
+        //         info: {
+        //             name: "Wireless Mouse",
+        //             brand: "Logitech",
+        //             specs: { cpu: "N/A", ram: "N/A" }
+        //         },
+        //         variants: [
+        //             { color: "White", price: 50, available: true }
+        //         ]
+        //         // 'tags' missing here to test default values
+        //     }
+        // ];
+
+        // 🟠🔶🔶🟠🔶🔶🟠
+        // Task = 1
+        // let [{ info: { specs: { ram: ram1 } } }, { variants: [{ available }] }] = products
+        // let [{ info: { name } }] = products
+        // let [, { info: { specs: { ram: ram2 } } }] = products
+        // const [{ info: { name, specs: { ram } } }, { info: { specs: { ram: ram2 } }, variants: [{ available }] }] = products
+
+        // 🔸🔸🔸 -->> one line task
+        // let [{ info: { name, specs: { ram: ram1 } }, variants: [{ available: available1 }] },
+        //     { info: { specs: { ram: ram2 } }, variants: [{ available: available2 }] }] = products
+        ///////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+
+        // const globalEcosystem = {
+        //     metadata: {
+        //         version: "2.4.0-stable",
+        //         lastUpdated: "2025-12-29T13:07:11Z",
+        //         tags: ["tech", "global", "ecosystem", "enterprise"],
+        //     },
+
+        //     infrastructure: {
+        //         servers: [
+        //             { id: "srv-01", region: "us-east", status: "online", load: 45 },
+        //             { id: "srv-02", region: "eu-central", status: "maintenance", load: 0 },
+        //             { id: "srv-03", region: "ap-south", status: "online", load: 88 },
+        //         ],
+        //         security: {
+        //             firewall: { active: true, rules: ["BLOCK_ICMP", "ALLOW_HTTPS"] },
+        //             encryption: "AES-256-GCM",
+        //         },
+        //     },
+
+
+        //     organizations: [
+        //         {
+        //             name: "CyberDyne Systems",
+        //             headquarters: { country: "USA", city: "Los Angeles" },
+        //             departments: {
+        //                 engineering: {
+        //                     lead: "Sarah Connor",
+        //                     teams: ["AI-Core", "Robotics", "Defense"],
+        //                     metrics: { budget: 5000000, headcount: 120 }
+        //                 },
+
+        //                 research: {
+        //                     lead: "Miles Dyson",
+        //                     focus: "Neural Networks",
+        //                     activeProjects: [
+        //                         { code: "T-800", deadline: "2029-08-04", priority: "High" },
+        //                         { code: "Skynet-Base", deadline: "2026-01-01", priority: "Critical" }
+        //                     ]
+        //                 }
+        //             }
+        //         },
+
+        //         {
+        //             name: "Stark Industries",
+        //             headquarters: { country: "USA", city: "Malibu" },
+        //             departments: {
+        //                 engineering: {
+        //                     lead: "Tony Stark",
+        //                     teams: ["Energy", "Armor", "CleanTech"],
+        //                     metrics: { budget: 99999999, headcount: 450 }
+        //                 },
+        //                 research: {
+        //                     lead: "Bruce Banner",
+        //                     focus: "Gamma Radiation",
+        //                     activeProjects: [
+        //                         { code: "Arc-Reactor", deadline: "2025-12-31", priority: "High" }
+        //                     ]
+        //                 }
+        //             }
+        //         }
+        //     ],
+
+        //     apiEndpoints: {
+        //         "v1/auth": { methods: ["POST"], rateLimit: 100 },
+        //         "v1/data": { methods: ["GET", "PUT", "DELETE"], rateLimit: 500 },
+        //         "v2/stream": { methods: ["GET"], rateLimit: 2000 }
+        //     },
+
+        //     utilityFunctions: {
+        //         calculateTotalLoad: function () {
+        //             return this.infrastructure.servers.reduce((acc, srv) => acc + srv.load, 0);
+        //         },
+        //         getStatusColor(status) {
+        //             const colors = { online: "green", maintenance: "orange", offline: "red" };
+        //             return colors[status] || "gray";
+        //         }
+        //     },
+
+        //     settings: {
+        //         notifications: { email: true, push: false, sms: { active: true, provider: "Twilio" } },
+        //         permissions: ["READ_PRIVILEGED", "WRITE_SYSTEM", "EXECUTE_JOB"]
+        //     }
+        // };
+
+        // 🟠🔶🔶🟠🔶🔶🟠
+        // Task = 2
+        // let { settings: { notifications: { push } } } = globalEcosystem
+        // let { organizations: [{ }, { departments: { research: { activeProjects: [{ deadline }] } } }] } = globalEcosystem
+        // let { organizations: [{ }, { name, departments:{engineering:{teams: [, , aghatech]}} }] } = globalEcosystem
+
+        // let { organizations: [{ departments: { research: { lead } } }] } = globalEcosystem
+
+        // let { organizations: [{ departments: { research: { activeProjects: [{ }, { deadline }] } } }] } = globalEcosystem
+        // console.log(deadline);
+        ///////////////////////////////////////////////////////////////////////////////////////////////
+
+        // 🚩🚩🚩🚩🚩
+        // Constructor
+        //🔶🔶🔶🔶 paractice1 🔶🔶🔶🔶
+        // function Clothes(brand, color, price) {
+        //     this.brand = brand
+        //     this.color = color
+        //     this.price = price
+        //     this.showDetails = function () {
+        //         console.log(`ye ${this.brand} ka brand hn is ka color ${this.color} hn is ke price ${this.price} `);
+        //     }
+        // };
+        // let clothes1 = new Clothes("gulAhemd", "purle", 2000);
+        // let clothes2 = new Clothes("Suti", "ofWhite", 9000);
+        // let clothes3 = new Clothes("jagwar", "black", 1000);
+
+        // clothes1.showDetails()
+        // clothes2.showDetails()
+        // clothes3.showDetails()
+
+
+
+
+        //  function House(owner, person, rooms, badrooms) {
+        //     this.owner = owner
+        //     this.person = person
+        //     this.rooms = rooms
+        //     this.badrooms = badrooms
+        //   House.prototype.showDetails = function () {
+        //         console.log(`ye ${this.owner} ka ghr hn is me ${this.person} person rhte hn is me ${this.rooms} rooms hn is me ${this.badrooms} badrooms hn`);
+
+        //     }
+        // }
+        // const Hassan = new House("Hassan", 3 , 4, 1);
+        // const Hasan = new House("Hasan", 6 , 3, 1);
+        // const Hussain = new House("Hussain", 4 , 3, 1);
+        ///////////////////////////////////////
+
+        //🔶🔶🔶🔶 paractice2 🔶🔶🔶🔶
+        // function Class(name, students, subject, floor) {
+        //     this.name = name
+        //     this.students = students
+        //     this.subject = subject
+        //     this.floor = floor
+        //     this.showDetails = function () {
+        //         console.log(`ye ${this.name} class hn is me ${this.students} students
+        //         hn aur is ka subject ${this.subject} hn ye wali class ${this.floor} floor pr hn`);
+
+        //     }
+        // }
+
+        // const Class1 = new Class("One", 29, "Maths", 1);
+        // const Class2 = new Class("two", 32, "Maths", 1);
+        // const Class3 = new Class("three", 22, "Maths", 1);
+        // const Class4 = new Class("fourth", 19, "Maths", 1);
+
+        // Class1.showDetails();
+        // Class2.showDetails();
+        // Class3.showDetails();
+        // Class4.showDetails() 
+
+
+        // 🚩🚩🚩🚩🚩
+        // Spread Operator
+        //🔶🔶🔶🔶 paractice1 --Basic 🔶🔶🔶🔶
+        ///////////////////////////////////
+        // const fruits = ["Apple", "Mango","grap", "Banana"];
+        // const newFruits = [...fruits]
+        // console.log(newFruits);
+        ///////////////////////////////////
+        // const fruits = ["Apple", "Mango","grap", "Banana"];
+        // const vagitable = ["patato", "oniyan","tamato",];
+        // const newFruits = [...fruits, ...vagitable]
+        // console.log(newFruits);
+        ///////////////////////////////////
+        // const user = {
+        //     name: "Hassan",
+        //     age: 20,
+        //     campus: "Bahadurabad",
+        //     modal: 10,
+        //     batch: "17"
+        // };
+        // const upgradeUser = {
+        //     ...user,
+        //     city: "karachi",
+        //     name: "Hussain"
+        // };
+        // console.log(upgradeUser);
+        ///////////////////////////////////
+        // const number = [10, 20, 30];
+        // function plus(a, b, c) {
+        //     return a + b + c
+        // }
+        // console.log(plus(...number));
+        ///////////////////////////////////
+        // const original = { a: 1, b: { c: 2 } };
+        // const copy = { ...original };
+
+        // copy.b.c = 99;
+        // console.log(original.b.c); // 99 (Original bhi change ho gaya!)
+        ///////////////////////////////////
+        // const name = "Gemeni";
+        // const chars = [...name];
+        // console.log(chars);
+
+        ///////////////////////////////////
+        // const userProfile = {
+        //     id: 1,
+        //     info: {
+        //         name: "Amit",
+        //         address: {
+        //             city: "Mumbai",
+        //             zip: 400001
+        //         }
+        //     }
+        // };
+
+        // const userUpgrade = {
+        //     ...userProfile,
+        //     info: {
+        //         ...userProfile.info,
+        //         address: {
+        //             ...userProfile.info.address,
+        //             city: "karachi",
+        //         }
+        //     }
+        // }
+
+        // console.log(userUpgrade.info.address.city);
+        // console.log(userProfile.info.address.city);
+        ///////////////////////////////////
+
+        // const inAdmin = false;
+        // const user = {
+        //     name: "Hasan",
+        //     email: "hasan789@.com",
+        //     ...inAdmin && { permissions: ["Read", "Write", "delete"]}
+        // };
+        // console.log(user);
+        // Agar isAdmin true hai, toh permissions add hongi. 
+        // Agar false hai, toh kuch add nahi hoga.
+
+        const products = [
+            { id: 1, name: "Laptop", price: 50000 },
+            { id: 2, name: "Mobile", price: 15000 },
+            { id: 3, name: "Tablet", price: 20000 }
+        ];
+        console.log(products);
+        const upgrade = [
+            products[0],
+            { ...products[1], price: 18000 },
+            products[1],
+        ];
+        console.log(upgrade);
+
+    </script>
+
+</body>
+
+</html>
